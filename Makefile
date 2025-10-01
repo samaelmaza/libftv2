@@ -6,7 +6,7 @@
 #    By: sreffers <sreffers@student.42madrid.c>     +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2025/09/25 19:04:03 by sreffers          #+#    #+#              #
-#    Updated: 2025/10/01 12:49:32 by sreffers         ###   ########.fr        #
+#    Updated: 2025/10/01 16:09:40 by sreffers         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -50,4 +50,4 @@ re: fclean all
 
 rebonus: fclean all bonus
 
-.PHONY: clean fclean re all bonus
+.PHONY: clean fclean re all bonus rebonus

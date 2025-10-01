@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   ft_lstadd_back.c                                   :+:      :+:    :+:   */
+/*   ft_lstadd_back_bonus.c                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: sreffers <sreffers@student.42madrid.c>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/09/14 11:43:51 by sreffers          #+#    #+#             */
-/*   Updated: 2025/09/28 15:53:57 by sreffers         ###   ########.fr       */
+/*   Updated: 2025/10/01 15:50:51 by sreffers         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -45,14 +45,12 @@ int main(void)
 {
     t_list *list = NULL;
 
-    // Test avec liste vide
     ft_lstadd_back(&list, ft_lstnew("first"));
-    print_list(list); // expected: first -> NULL
+    print_list(list);
 
-    // Ajout d’éléments
     ft_lstadd_back(&list, ft_lstnew("second"));
     ft_lstadd_back(&list, ft_lstnew("third"));
-    print_list(list); // expected: first -> second -> third -> NULL
+    print_list(list);
 
     return (0);
 }
