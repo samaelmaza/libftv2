@@ -6,7 +6,7 @@
 /*   By: sreffers <sreffers@student.42madrid.c>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/09/08 18:41:13 by sreffers          #+#    #+#             */
-/*   Updated: 2025/09/28 21:48:05 by sreffers         ###   ########.fr       */
+/*   Updated: 2025/10/01 19:20:53 by sreffers         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,7 +17,7 @@ char	*ft_strchr(const char *s, int c)
 	i = 0;
 	while (s[i])
 	{
-		if (s[i] == c)
+		if (s[i] == (unsigned char)c)
 		{
 			return ((char *)&s[i]);
 		}
@@ -32,5 +32,5 @@ char	*ft_strchr(const char *s, int c)
 
 int main()
 {
-	printf("%s\n",ft_strchr("hola q tal", 't'));
+	printf("%s\n",ft_strchr("hola q tal", 't' + 256));
 }*/
