@@ -6,7 +6,7 @@
 /*   By: sreffers <sreffers@student.42madrid.c>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/09/16 11:42:39 by sreffers          #+#    #+#             */
-/*   Updated: 2025/10/01 19:16:19 by sreffers         ###   ########.fr       */
+/*   Updated: 2025/10/01 23:35:41 by sreffers         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,7 +25,7 @@ char	*ft_substr(char const *s, unsigned int start, size_t len)
 		sub[0] = '\0';
 		return (sub);
 	}
-	if (len > ft_strlen(s))
+	if (len > ft_strlen(s) - start)
 		len = ft_strlen(s) - start;
 	sub = malloc(sizeof(char) * (len + 1));
 	if (!sub)
