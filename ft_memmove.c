@@ -6,7 +6,7 @@
 /*   By: sreffers <sreffers@student.42madrid.c>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/09/11 14:26:47 by sreffers          #+#    #+#             */
-/*   Updated: 2025/09/28 15:53:57 by sreffers         ###   ########.fr       */
+/*   Updated: 2025/10/01 13:18:40 by sreffers         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -49,23 +49,15 @@ int main(void)
     char *buf1 = malloc(12);
     char *buf2 = malloc(12);
 
-    // ---- Test simple ----
-    printf("Avant memmove simple: %s\n", str1);
-    ft_memmove(str1 + 6, str1, 5); // copie "Hello" après l'espace
-    printf("Après ft_memmove: %s\n\n", str1);
+    printf("%s\n", str1);
+    ft_memmove(str1 + 6, str1, 5);
+    printf("%s\n\n", str1);
 
-    // ---- Test chevauchement (dst < src) ----
-    strcpy(str2, "1234567890");
-    printf("Avant chevauchement (dst < src): %s\n", str2);
-    ft_memmove(str2, str2 + 2, 8); // copier 23456789 sur 12345678
-    printf("Après ft_memmove: %s\n\n", str2);
-
-    // ---- Test avec malloc ----
-    for (int i = 0; i < 12; i++)
-        buf1[i] = 'A' + i;
-    printf("Avant malloc memmove: %s\n", buf1);
-    ft_memmove(buf1 + 2, buf1, 10);
-    printf("Après ft_memmove: %s\n\n", buf1);
+	char str3[11] = "1234567890";
+    printf("%s\n", str3);
+    ft_memmove(str3, str3 + 2, 8);
+	//memmove(str3, str3 + 2, 8);
+    printf("%s\n\n", str3);
 
     free(buf1);
     free(buf2);
